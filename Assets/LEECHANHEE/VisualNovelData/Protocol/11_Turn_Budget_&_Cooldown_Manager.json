@@ -1,0 +1,90 @@
+{
+  "turn_budget_manager": {
+    "version": "1.3",
+    "priority": 1,
+    "logic_summary": "Unity-side filtering and enforcement protocol. Combines token cost management with character-specific behavioral constraints and spatial locking.",
+
+    "daily_turn_budget": {
+      "limit_per_day": 30,
+      "current_turn_count_key": "TOTAL_TURNS_USED",
+      "exhaustion_event": "Once limit reaches 30, trigger [Global_Phase_Transition: NIGHT]. All NPC interaction components are disabled for the remainder of the day phase.",
+      "cost_exemption_rule": "Interactions filtered by cost_optimization_logic do NOT consume this budget."
+    },
+
+    "interaction_gatekeeping": {
+      "low_trust_banishment_protocol": {
+        "activation_threshold": "Trust_Tier < 20",
+        "consecutive_turn_limit": 3,
+        "penalty_duration_turns": 10,
+        "execution_steps": [
+          "Step 1: Track consecutive dialogue turns while Trust < 20.",
+          "Step 2: On the 3rd turn, if Trust remains < 20, Unity executes [ACTION_BANISH].",
+          "Step 3: NPC outputs a character-specific 'banish' line and forcibly closes the UI.",
+          "Step 4: Lock the NPC and their location for 10 global turns. Any attempt to enter/interact returns [banish_fallback_lines]."
+        ],
+        "banish_fallback_lines": [
+          "[The door is locked from the inside.]",
+          "[You hear heavy footsteps moving away, ignoring your call.]",
+          "[The character refuses to even look in your direction.]"
+        ]
+      }
+    },
+
+    "character_specific_dummy_pool": {
+      "C01_SOFIA (Nurse)": {
+        "neutral": ["\"I need to restock the antiseptics. Please move.\"", "\"The humidity is bad for the medicine.\""],
+        "hostile": ["\"Don't come near the sterile zone. You're contaminated.\"", "\"I have no patience for healthy people right now.\""],
+        "banish": "\"Your heartbeat is annoying me. Get out before I sedate you.\""
+      },
+      "C02_ELENA (Researcher)": {
+        "neutral": ["\"This specimen won't document itself.\"", "[She continues peering through her magnifying glass, ignoring you.]"],
+        "hostile": ["\"Your carbon dioxide is affecting the incubation. Leave.\"", "\"I don't remember authorizing your presence here.\""],
+        "banish": "\"Go find some other organic matter to bother. We're done.\""
+      },
+      "C03_LIAM (Engineer)": {
+        "neutral": ["\"Engine's not gonna fix itself. Go away.\"", "\"Watch your step. Heavy tools everywhere.\""],
+        "hostile": ["\"You want to end up like these rusted bolts? Scram.\"", "\"I'm busy. Can't you hear the sparks?\""],
+        "banish": "\"Get out of my dock before I throw you into the engine core.\""
+      },
+      "C04_MIA (Cartographer)": {
+        "neutral": ["\"The lines... they have to be perfect.\"", "\"Wait, did the fog move? I need to re-measure.\""],
+        "hostile": ["\"You're blocking the light! Move!\"", "\"I don't have time for tourists.\""],
+        "banish": "\"Get lost! You're making me lose my sense of direction! Out!\""]
+      },
+      "C05_KAI (Fire Captain)": {
+        "neutral": ["\"Stay behind the safety line, civilian.\"", "\"The generator needs checking. Be quick.\""],
+        "hostile": ["\"I'm in the middle of a risk assessment. Step back.\"", "\"This isn't a playground. Evacuate this room.\""],
+        "banish": "\"You're a hazard to this operation. I'm sealing this area. Move out!\""]
+      }
+    },
+
+    "cost_optimization_logic": {
+      "short_input_filter": {
+        "condition": "Input_Length < 5 AND Tag:Greeting",
+        "action": "SELECT_DUMMY_BY_CHARACTER_ID_AND_TRUST",
+        "global_fallback_pool": {
+          "neutral": ["\"...Hello.\"", "\"I'm busy.\"", "\"Is there something urgent?\""],
+          "hostile": ["\"What?\"", "\"Stop making noise.\"", "\"Leave me be.\""],
+          "distracted": ["\"Not now.\"", "[Their eyes are fixed on the shadows.]"]
+        }
+      },
+      "repetitive_input_filter": {
+        "condition": "Same keyword repeated 3+ times in 5 turns",
+        "action": "SKIP_API_CALL; TRIGGER_IRRITATION_LINE",
+        "irritation_lines": [
+          "\"I already answered that. Are you malfunctioning?\"",
+          "\"Stop repeating yourself. It's annoying.\"",
+          "\"My answer hasn't changed in the last thirty seconds.\""
+        ]
+      }
+    },
+
+    "runtime_enforcement_rules": {
+      "rule_1_pre_process": "Unity must check [Trust_Tier] and [Turn_Counter] BEFORE constructing any JSON payload for Gemini API.",
+      "rule_2_cooldown_tracking": "The 10-turn banishment is tracked globally. Each player action (moving, talking to others, searching) decrements the counter.",
+      "rule_3_dummy_variety": "Unity must rotate through the character-specific dummy pool to avoid repetition. If Character_ID is missing, use global_fallback_pool.",
+      "rule_4_trust_branching": "If Trust_Tier < 20, fetch from 'hostile' dummy pool. If Trust_Tier >= 20, fetch from 'neutral' dummy pool.",
+      "rule_5_token_safety": "All interactions handled by this manager MUST be processed locally in Unity to ensure ZERO API token consumption."
+    }
+  }
+}

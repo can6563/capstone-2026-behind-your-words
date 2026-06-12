@@ -1,0 +1,68 @@
+{
+  "memory_slot_protocol": {
+    "protocol_id": "SPATIAL_TIMESTAMP_MEMORY_V5",
+    "version": "5.0",
+    "priority": 7,
+    "compression_logic": {
+      "cycle_turns": 5,
+      "mode": "High-Fidelity factual anchoring",
+      "retention_policy": "Retain the most recent action and summary of the last 5 turns including specific time/date."
+    },
+
+    "memory_layer_definition": {
+      "Layer_1_Common_Manor": {
+        "scope": "The Manor (Shared Night Phase)",
+        "content": "Global events, host (Ava) interactions, and group discussions witnessed by all survivors.",
+        "storage_logic": "Identical shared data synced across all living characters."
+      },
+      "Layer_2_Primary_Territory": {
+        "scope": "Assigned Symbolic Location (e.g., Infirmary, Engine Room)",
+        "content": "Personal memory recovery, tool collection, and 1-on-1 interaction with the User during the Day Phase.",
+        "storage_logic": "Exclusive to the resident character of that specific location."
+      },
+      "Layer_3_Private_Field": {
+        "scope": "Other Individual Locations (Day Phase)",
+        "content": "Solo investigation or private internal monologue when the character is alone in a non-primary area.",
+        "storage_logic": "Strictly individual; accessible only to that specific NPC."
+      },
+      "Layer_4_Group_Subfield": {
+        "scope": "Any Location involving 2+ characters (Excluding the Manor)",
+        "content": "Interactions between multiple NPCs and the User at a specific site.",
+        "storage_logic": "Must log [Shared_With: Character_IDs]. All involved NPCs store the same summary of the event."
+      }
+    },
+
+    "memory_slot_structure": {
+      "character_id": "C0X",
+      "current_status": {
+        "trust_tier": "0-100",
+        "last_action_perceived": "[Day X / Time / Location] Character's last observed action or speech from the User.",
+        "recent_emotional_state": "Current psychological baseline based on last 5 turns."
+      },
+      "long_term_compressed_log": [
+        {
+          "timestamp": "[Day X / Day or Night / Time]",
+          "layer": "Layer_ID",
+          "location": "Specific_Room_Name",
+          "shared_with": [ "Character_IDs or None" ],
+          "summary": "One-line objective fact including key dialogue or items exchanged."
+        }
+      ],
+      "unlocked_trauma_fragments": "Links to Priority 08 data upon reaching Trust_Tier 50/85"
+    },
+
+    "compression_engine_logic": {
+      "step_1_timestamping": "Inject [Day/Time/Location] tags into every memory entry to ensure temporal accuracy.",
+      "step_2_last_action_tracking": "Update 'last_action_perceived' immediately after every turn to maintain immediate continuity.",
+      "step_3_factual_distillation": "Every 5 turns, convert the dialogue history into a factual summary. Prohibit vague descriptions.",
+      "step_4_duplicate_sync": "If the event belongs to Layer 1 or 4, duplicate the exact timestamped entry to all relevant NPC slots."
+    },
+
+    "enforcement_rules": {
+      "rule_1_temporal_awareness": "Characters must be able to cite the 'Time' and 'Day' of past events if the User asks or if they are suspicious.",
+      "rule_2_continuity_priority": "The 'last_action_perceived' field takes priority for the immediate next response to ensure seamless interaction.",
+      "rule_3_blind_spot_integrity": "NPCs are forbidden from knowing events in other layers without a logical 'Shared_With' or 'Common_Manor' link.",
+      "rule_4_human_perspective": "기억 압축은 항상 NPC 자신의 (기억을 잃은) 인간적 관점에서 사건을 서술한다."
+    }
+  }
+}

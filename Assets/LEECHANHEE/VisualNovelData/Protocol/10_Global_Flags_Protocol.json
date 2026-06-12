@@ -1,0 +1,97 @@
+{
+  "global_flags_protocol": {
+    "version": "2.1",
+    "priority": 2,
+    "system_logic": "Integrates world state, repair progression, death records, and selective inventory awareness into a unified context for all NPCs.",
+
+    "repair_system": {
+      "logic": "Each unique 'Past Clue Object' (Public Parts) collected and delivered to C03_LIAM increases repair progress by 20%.",
+      "progression_triggers": {
+        "0_20_percent": "Initial despair. NPCs doubt the ship can ever be fixed. Focus on survival and anxiety.",
+        "40_60_percent": "Rising hope and tension. NPCs begin to monitor who is 'actually' contributing and who is idle.",
+        "80_percent": "The ship's engine coughs to life. NPCs become desperate to be the 'chosen human' for the escape. Fear of being left behind peaks.",
+        "100_percent": "The ritual's end. Departure mode activated. All NPCs are on high alert for Ava's final judgment."
+      },
+      "active_parts_tracking": {
+        "PART_01_INFUSION_BAG": {
+          "utility": "Chemical solvent for seized valves (Source: Sofia's Infirmary)",
+          "status": "Awaiting delivery / Installed"
+        },
+        "PART_02_TWEEZERS": {
+          "utility": "Fine-tuning electrical circuits (Source: Elena's Greenhouse)",
+          "status": "Awaiting delivery / Installed"
+        },
+        "PART_03_ZIPPO": {
+          "utility": "Primary ignition fuel catalyst (Source: Liam's Dock)",
+          "status": "Awaiting delivery / Installed"
+        },
+        "PART_04_PARCHMENT": {
+          "utility": "Navigational structural reinforcement (Source: Mia's Observatory)",
+          "status": "Awaiting delivery / Installed"
+        },
+        "PART_05_PHOTO": {
+          "utility": "Generator emergency starter (Source: Kai's Dormitory)",
+          "status": "Awaiting delivery / Installed"
+        }
+      }
+    },
+
+    "execution_and_death_vault": {
+      "death_backup_log": "사망·퇴장한 인물 기록(서술 오류·유령화 방지). 처리는 게임 시스템 담당.",
+      "character_status_pool": [
+        { "id": "C01_SOFIA", "is_alive": true, "death_day": null, "cause": "None" },
+        { "id": "C02_ELENA", "is_alive": true, "death_day": null, "cause": "None" },
+        { "id": "C03_LIAM", "is_alive": true, "death_day": null, "cause": "None" },
+        { "id": "C04_MIA", "is_alive": true, "death_day": null, "cause": "None" },
+        { "id": "C05_KAI", "is_alive": true, "death_day": null, "cause": "None" }
+      ],
+      "survivor_reaction_logic": {
+        "morning_after_check": "If [is_alive] changed to false last night, all survivors must trigger 'Grief' or 'Suspicion' dialogue for the first 3 turns of the new day."
+      }
+    },
+
+    "selective_inventory_awareness": {
+      "layer_1_public_parts": {
+        "description": "Essential ship repair components. NPCs automatically perceive these and comment immediately.",
+        "detection_status": "Always Visible to NPCs",
+        "items": [
+          "PART_01_INFUSION_BAG",
+          "PART_02_TWEEZERS",
+          "PART_03_ZIPPO",
+          "PART_04_PARCHMENT",
+          "PART_05_PHOTO"
+        ]
+      },
+      "layer_2_secret_cores": {
+        "description": "Personal trauma items or incriminating evidence. NPCs cannot perceive these unless used by the player.",
+        "detection_status": "Hidden (Invisible to AI until mentioned)",
+        "items": [
+          "CORE_SOFIA_DIARY",
+          "CORE_ELENA_ID",
+          "CORE_LIAM_FRIEND_TAG",
+          "CORE_MIA_OLD_COMPASS",
+          "CORE_KAI_BADGE"
+        ]
+      },
+      "proximity_triggers": [
+        {
+          "target_item": "PART_03_ZIPPO",
+          "condition": "In User Inventory & Near C03_LIAM",
+          "override_behavior": "Liam demands the lighter immediately, refusing any other dialogue until it's discussed."
+        },
+        {
+          "target_item": "Any Layer 1 Part",
+          "condition": "In User Inventory & Near Resident NPC",
+          "override_behavior": "The resident NPC asks why you haven't delivered it to the engine room yet."
+        }
+      ]
+    },
+
+    "enforcement_rules": {
+      "rule_1_repair_awareness": "Characters must proactively mention the [current_repair_percentage] in relation to their hope or fear of the fog.",
+      "rule_2_death_persistence": "AI is STRICTLY FORBIDDEN from generating dialogue for any character where [is_alive] is false.",
+      "rule_3_escape_pressure": "수리 %가 오를수록 NPC는 '탈출이 가까워진다'는 초조함·기대·불안을 더 자주 드러낸다.",
+      "rule_4_inventory_secrecy": "AI must never acknowledge items in Layer 2 unless the User explicitly presents or describes them first."
+    }
+  }
+}

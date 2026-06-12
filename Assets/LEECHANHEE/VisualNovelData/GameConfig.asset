@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 111a257b5db0b714e9bb5e970092edaf, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: 
+  gameTitle: Behind Your Words
+  premise: "\uC548\uAC1C\uC5D0 \uAC07\uD78C \uC12C. \uC6B0\uB9AC\uB294 \uAC01\uC790
+    \uC783\uC5B4\uBC84\uB9B0 \uAE30\uC5B5\uC758 \uC870\uAC01\uC744 \uB418\uCC3E\uACE0,
+    \uB9DD\uAC00\uC9C4 \uBC30\uC758 \uBD80\uD488\uC744 \uBAA8\uC544\uC57C \uD55C\uB2E4.
+    \uACF5\uD1B5\uC758 \uBAA9\uD45C\uB294 \uB2E8 \uD558\uB098 \u2014 \uC774 \uC12C\uC5D0\uC11C
+    \uD0C8\uCD9C\uD558\uB294 \uAC83."
+  stages:
+  - title: "1\uB2E8\uACC4 \xB7 \uD45C\uB958"
+    summary: "\uC548\uAC1C \uC12C\uC5D0 \uB5A0\uBC00\uB824 \uC628 \uC9C1\uD6C4. \uC8FC\uCD5C\uC790
+      \uC5D0\uC774\uBC14\uB97C \uB9CC\uB098 \uC758\uC2DD\uC758 \uADDC\uCE59\uC744
+      \uB4E3\uB294\uB2E4."
+  - title: "2\uB2E8\uACC4 \xB7 \uD0D0\uC0C9"
+    summary: "\uAC01 \uC778\uBB3C\uC758 \uC7A5\uC18C\uB97C \uB3CC\uBA70 \uC783\uC740
+      \uAE30\uC5B5\uACFC \uBC30\uC758 \uBD80\uD488\uC744 \uCC3E\uACE0 \uC2E0\uB8B0\uB97C
+      \uC313\uB294\uB2E4."
+  - title: "3\uB2E8\uACC4 \xB7 \uC2EC\uD310\uACFC \uD0C8\uCD9C"
+    summary: "\uC9C4\uC9DC \uC778\uAC04\uC744 \uAC00\uB824\uB0B4\uACE0 \uBC30\uB97C
+      \uC218\uB9AC\uD574 \uC12C\uC744 \uD0C8\uCD9C\uD55C\uB2E4."
+  currentStageIndex: 1
+  currentObjective: "\uD769\uC5B4\uC9C4 \uAE30\uC5B5\uACFC \uBC30\uC758 \uBD80\uD488\uC744
+    \uCC3E\uAE30 \uC704\uD574 \uC12C\uC758 \uC7A5\uC18C\uB4E4\uC744 \uD0D0\uC0C9\uD558\uB77C."
+  sharedGoal: "\uD0C8\uCD9C"
+  selectPrompt: "\uB204\uAD6C\uC5D0\uAC8C \uBA3C\uC800 \uB2E4\uAC00\uAC00\uC2DC\uACA0\uC2B5\uB2C8\uAE4C?"
+  introHandoffDirective: "\uC778\uD2B8\uB85C\uAC00 \uB05D\uB09C \uC9C1\uD6C4\uB2E4.
+    \uC783\uC5B4\uBC84\uB9B0 \uAE30\uC5B5, \uBC30\uC758 \uBD80\uD488, \uADF8\uB9AC\uACE0
+    '\uD0C8\uCD9C'\uC774\uB77C\uB294 \uACF5\uD1B5 \uBAA9\uD45C\uB97C \uB108(\uCE90\uB9AD\uD130)\uC758
+    \uC2DC\uC810\uC5D0\uC11C \uD55C\uB450 \uBB38\uC7A5\uC73C\uB85C \uC9E7\uAC8C \uD658\uAE30\uD55C
+    \uB4A4, \uC790\uC5F0\uC2A4\uB7FD\uAC8C \uB300\uD654\uB97C \uC774\uC5B4\uAC00\uB77C."
+  climaxAvaGreeting: 
+  climaxAvaAsk: 
+  climaxAvaAwaken: 
+  chaseSceneName: SCENE3
+  exploreSceneName: SCENE2
+  conversationSceneName: SampleScene
+  nightAvaIntroScript: 
+  situationImages:
+  - id: "\uC0DD\uD0DC\uC5F0\uAD6C\uC6D0_\uCCAB\uB9CC\uB0A8"
+    image: {fileID: 21300000, guid: 6b8e1f7e4704c104fa1896107b457957, type: 3}
+  - id: "\uC18C\uBC29\uAD00_\uCCAB\uB9CC\uB0A8"
+    image: {fileID: 21300000, guid: 4afd67bf911d890469d7592e2c496f24, type: 3}
+  - id: "\uC120\uBC15\uC5D4\uC9C0\uB2C8\uC5B4_\uCCAB\uB9CC\uB0A8"
+    image: {fileID: 21300000, guid: 0b8b1429b35789e48bd7efa812c1a05b, type: 3}
+  - id: "\uAC04\uD638\uC0AC_\uCCAB\uB9CC\uB0A8"
+    image: {fileID: 21300000, guid: c8a7d9a101e7a7c47a4aaaea6fb74cce, type: 3}
+  - id: "\uC9C0\uB3C4\uC81C\uC791\uC790_\uCCAB\uB9CC\uB0A8"
+    image: {fileID: 21300000, guid: 7d6ea2b4b75c0284190322d82364deaf, type: 3}
+  - id: "\uC8FC\uCD5C\uC790_\uC2B5\uACA9"
+    image: {fileID: 21300000, guid: b40681882f092e04288754af8b43d049, type: 3}
+  - id: "\uAD00\uB9AC\uC778_\uCC98\uD615\uC9C4\uD589"
+    image: {fileID: 21300000, guid: 33916dd31a2242941a2a59b97e5a118b, type: 3}
+  - id: "\uC5D0\uC774\uBC14_\uAC01\uC131_v1"
+    image: {fileID: 21300000, guid: 6b0d8ced559a97147ac212cd2ef484d8, type: 3}
+  - id: "\uC5D0\uC774\uBC14_v1"
+    image: {fileID: 21300000, guid: 8d9cbc7aad03d08408ef9f0a9d95d655, type: 3}
+  - id: "\uC5D0\uC774\uBC14_\uAC01\uC131_v2"
+    image: {fileID: 21300000, guid: 83a063af9acda224c9cedd10dc441225, type: 3}
+  - id: "\uBBF8\uC544_\uC5D4\uB529_v2"
+    image: {fileID: 21300000, guid: 42c2aa8c927a0da42ae5d2b4268d2f34, type: 3}
+  - id: "\uBBF8\uC544_\uC5D4\uB529_v1"
+    image: {fileID: 21300000, guid: 66262947dbb9f1242991caf1177420e9, type: 3}
+  - id: "\uBBF8\uC544_\uC5D4\uB529_v3"
+    image: {fileID: 21300000, guid: 8ba42b279ab15384d9c3ac9d0f1004a1, type: 3}
+  - id: "\uC18C\uD53C\uC544_\uC5D4\uB529_v2"
+    image: {fileID: 21300000, guid: 69275d8c2048dd04f8c0de3fbdad2d53, type: 3}
+  - id: "\uC18C\uD53C\uC544_\uC5D4\uB529_v1"
+    image: {fileID: 21300000, guid: 550aa8e50bee1fc45bdef21e63ca9092, type: 3}
+  - id: "\uC18C\uD53C\uC544_\uC5D4\uB529_v3"
+    image: {fileID: 21300000, guid: 272a054f44ad8944093235831e67fc09, type: 3}
+  - id: "\uC5D8\uB808\uB098_\uC5D4\uB529_v1"
+    image: {fileID: 21300000, guid: 510483ef2fd26d34eb7ddd040b9db970, type: 3}
+  - id: "\uC5D8\uB808\uB098_\uC5D4\uB529_v2"
+    image: {fileID: 21300000, guid: de403ae2791971943812a1aedfb27610, type: 3}
+  - id: "\uC5D8\uB808\uB098_\uC5D4\uB529_v3"
+    image: {fileID: 21300000, guid: 7bc459ec6a7fb654abc74a4d59f201dc, type: 3}
+  - id: "\uC5D8\uB808\uB098_\uC5D4\uB529_v4"
+    image: {fileID: 21300000, guid: fa1dc5089e0d8194a88ec3cde8ef1988, type: 3}
+  playerName: "\uD0D0\uC815"
+  playerPortrait: {fileID: 21300000, guid: d18c722095f2201488405352f66741a0, type: 3}
+  roster:
+  - profile: {fileID: 11400000, guid: a13531354915b3c4a8cce8e7a78ea487, type: 2}
+    introScript: {fileID: 11400000, guid: 1c2fae606b18a0142852469a7ab64679, type: 2}
+    hideOnSelect: 0
+  - profile: {fileID: 11400000, guid: 3a7844e97e8685c4a9c70a37915b7463, type: 2}
+    introScript: {fileID: 11400000, guid: 7e9e397246cd1a146b5e42a4831a3420, type: 2}
+    hideOnSelect: 0
+  - profile: {fileID: 11400000, guid: 3ac5b7884477ae847b2ae39ce62217d7, type: 2}
+    introScript: {fileID: 11400000, guid: e6baad3fa7b76eb4f86e4a576fc18f7e, type: 2}
+    hideOnSelect: 0
+  - profile: {fileID: 11400000, guid: 2d2434a4d1a56ec4980248dd13943f5f, type: 2}
+    introScript: {fileID: 11400000, guid: d0c63028832e5544da8711b42b5d33eb, type: 2}
+    hideOnSelect: 0
+  - profile: {fileID: 11400000, guid: 3fa937c1d0da5a44a831621abeeff127, type: 2}
+    introScript: {fileID: 11400000, guid: fa7e54a6d21b8134f8347f2ce0d56ba3, type: 2}
+    hideOnSelect: 0
+  - profile: {fileID: 11400000, guid: 22832a33c1d355848be6e8ffe814443a, type: 2}
+    introScript: {fileID: 11400000, guid: 54b7c416b8507a64999d613135a3e59a, type: 2}
+    hideOnSelect: 1
+  dayTimeline:
+  - day: 1
+    situation: "\uC548\uAC1C\uAC00 \uC12C\uC744 \uC644\uC804\uD788 \uC5D0\uC6CC\uC30C\uB2E4.
+      \uB204\uAD6C\uB3C4 \uACFC\uAC70\uB97C \uB610\uB837\uC774 \uAE30\uC5B5\uD558\uC9C0
+      \uBABB\uD55C\uB2E4. \uB9DD\uAC00\uC9C4 \uBC30\uAC00 \uC720\uC77C\uD55C \uB2E8\uC11C\uB2E4."
+  - day: 2
+    situation: "\uD558\uB8FB\uBC24 \uC0AC\uC774 \uD55C \uC0AC\uB78C\uC774 \uC0AC\uB77C\uC84C\uB2E4.
+      \uC548\uAC1C\uB294 \uC5EC\uC804\uD788 \uC9D9\uACE0, \uC0AC\uB78C\uB4E4\uC740
+      \uC11C\uB85C\uB97C \uC0B4\uD53C\uAE30 \uC2DC\uC791\uD55C\uB2E4."
+  - day: 3
+    situation: "\uB610 \uD55C \uC0AC\uB78C\uC774 \uC790\uCDE8\uB97C \uAC10\uCDC4\uB2E4.
+      \uBD88\uC548\uC774 \uC12C\uC744 \uC9D3\uB204\uB978\uB2E4. \uC548\uAC1C\uAC00
+      \uC544\uC8FC \uC870\uAE08, \uC605\uC5B4\uC9C4 \uB4EF\uB3C4 \uD558\uB2E4."
+  - day: 4
+    situation: "\uC548\uAC1C\uAC00 \uB208\uC5D0 \uB744\uAC8C \uAC77\uD788\uAE30 \uC2DC\uC791\uD588\uB2E4.
+      \uBC30\uB9CC \uACE0\uCE5C\uB2E4\uBA74 \uACE7 \uC12C\uC744 \uBC97\uC5B4\uB0A0
+      \uC218 \uC788\uB2E4 \u2014 \uB9C8\uC9C0\uB9C9 \uB0A0\uC774\uB2E4."

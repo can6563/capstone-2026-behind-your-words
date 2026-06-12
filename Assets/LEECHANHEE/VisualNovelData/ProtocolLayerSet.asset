@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3023dda2459da345a519095cfcedcbe, type: 3}
+  m_Name: ProtocolLayerSet
+  m_EditorClassIdentifier: 
+  layers:
+  - label: 00_Master_OOC_Core
+    priority: 0
+    enabled: 1
+    file: {fileID: 4900000, guid: dc55e3a6ad58c90478b69c334cbd8c4a, type: 3}
+    inlineOverride: 
+  - label: 01_System_Protocol
+    priority: 1
+    enabled: 1
+    file: {fileID: 4900000, guid: 7d31858d593084e478b2b6ab38eeb0cb, type: 3}
+    inlineOverride: 
+  - label: 02_Main_Respone
+    priority: 2
+    enabled: 1
+    file: {fileID: 4900000, guid: fc93991da05d15c48b6ac8a25d64487b, type: 3}
+    inlineOverride: 
+  - label: 03_Character_Nodes_Full_Complete
+    priority: 3
+    enabled: 0
+    file: {fileID: 4900000, guid: ae04a410c6fe03641ac62299c24bb12f, type: 3}
+    inlineOverride: 
+  - label: 04_Lorebook_Nodes_Advanced
+    priority: 4
+    enabled: 0
+    file: {fileID: 4900000, guid: a60d834e29dd9de4494dd134507d3d68, type: 3}
+    inlineOverride: 
+  - label: 05_Behavioral_Calibration_Protocol_Final
+    priority: 5
+    enabled: 1
+    file: {fileID: 4900000, guid: 992888946ee7cb848a8217a07ef2aed3, type: 3}
+    inlineOverride: 
+  - label: 06_Response_Protocol
+    priority: 6
+    enabled: 0
+    file: {fileID: 4900000, guid: e0fe4823e06095249942b133a2d23530, type: 3}
+    inlineOverride: 
+  - label: 07_Global_Binding_Summary_Full
+    priority: 7
+    enabled: 0
+    file: {fileID: 4900000, guid: 7a47d423270c572439d928d0bfb5ff84, type: 3}
+    inlineOverride: 
+  - label: 08_Trauma_Fragments
+    priority: 8
+    enabled: 0
+    file: {fileID: 4900000, guid: 04d5bc90d1a171f41b91712eca8cd7c6, type: 3}
+    inlineOverride: 
+  - label: 09_Individual_Emotional_Table
+    priority: 9
+    enabled: 0
+    file: {fileID: 4900000, guid: 75e64b4984f71ad4198d0768c49b7b40, type: 3}
+    inlineOverride: 
+  - label: 10_Global_Flags_Protocol
+    priority: 10
+    enabled: 0
+    file: {fileID: 4900000, guid: 0ff4debfbe6a76448b07286a54f20bff, type: 3}
+    inlineOverride: 
+  - label: 11_Turn_Budget_&_Cooldown_Manager
+    priority: 11
+    enabled: 0
+    file: {fileID: 4900000, guid: 7f54b5497b913b245b458f1692506eb5, type: 3}
+    inlineOverride: 
+  - label: 12_Final_Judgment_Ritual
+    priority: 12
+    enabled: 0
+    file: {fileID: 4900000, guid: 315754bedf48ca64f87e49a013abdf85, type: 3}
+    inlineOverride: 

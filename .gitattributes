@@ -1,0 +1,28 @@
+# 줄바꿈 정규화
+* text=auto eol=lf
+
+# Unity 텍스트 직렬화 (씬/프리팹/에셋) — 머지 도구용 표시
+*.cs        text diff=csharp eol=lf
+*.shader    text eol=lf
+*.unity     -text merge=unityyamlmerge diff
+*.prefab    -text merge=unityyamlmerge diff
+*.asset     -text merge=unityyamlmerge diff
+*.meta      -text merge=unityyamlmerge diff
+*.mat       -text merge=unityyamlmerge diff
+*.controller -text merge=unityyamlmerge diff
+
+# 바이너리 (diff/머지 비활성)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.tga  binary
+*.psd  binary
+*.fbx  binary
+*.mp3  binary
+*.wav  binary
+*.ogg  binary
+*.mp4  binary
+*.mov  binary
+*.ttf  binary
+*.otf  binary

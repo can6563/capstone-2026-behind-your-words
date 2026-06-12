@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5083340168556353532
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4483755704293290059}
+  - component: {fileID: 409793790102568825}
+  - component: {fileID: 1797688045712247485}
+  - component: {fileID: 4610118763891203238}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4483755704293290059
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5083340168556353532}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.6480613, y: 1.7728131, z: 16.141336}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &409793790102568825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5083340168556353532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c629a5a3e914144a9f89e67f4ecd9ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  titleGroup: {fileID: 0}
+  introVideo: {fileID: 0}
+  videoDisplay: {fileID: 0}
+  spawnPoint: {fileID: 0}
+  player: {fileID: 0}
+  minimapUI: {fileID: 0}
+  hideOnStart:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  titleFadeDuration: 1.5
+  blackoutFadeDuration: 1
+--- !u!114 &1797688045712247485
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5083340168556353532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87848c4f820115a4f931a75ea4700dcf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  currentPhase: 0
+--- !u!114 &4610118763891203238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5083340168556353532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c38191dd76a7b024fb72aa84d481c2c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  npcSlots:
+  - npc: {fileID: 0}
+    briefingPoint: {fileID: 0}
+    investigatingPoint: {fileID: 0}
+  - npc: {fileID: 0}
+    briefingPoint: {fileID: 0}
+    investigatingPoint: {fileID: 0}
+  - npc: {fileID: 0}
+    briefingPoint: {fileID: 0}
+    investigatingPoint: {fileID: 0}
+  - npc: {fileID: 0}
+    briefingPoint: {fileID: 0}
+    investigatingPoint: {fileID: 0}
+  - npc: {fileID: 0}
+    briefingPoint: {fileID: 0}
+    investigatingPoint: {fileID: 0}
+  uisToEnable:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  tutorialPanel: {fileID: 0}

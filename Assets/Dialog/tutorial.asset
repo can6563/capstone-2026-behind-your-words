@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f35c937ae58267439d263494b721e71, type: 3}
+  m_Name: tutorial
+  m_EditorClassIdentifier: 
+  backgroundImage: {fileID: 21300000, guid: 85cdc90c68b7e094186d43a98af63ba6, type: 3}
+  defaultLeftSprite: {fileID: 21300000, guid: 5ef259dce155ddd4cb22c3770e096766, type: 3}
+  defaultRightSprite: {fileID: 21300000, guid: e637a697fef79564d8f66063a23978e2, type: 3}
+  changePhaseAfter: 1
+  nextPhase: 1
+  lines:
+  - speakerName: "\uC8FC\uCD5C\uC790"
+    dialogueText: "\uC548\uB155"
+    isLeftSpeaker: 1
+    leftSpriteOverride: {fileID: 0}
+    rightSpriteOverride: {fileID: 0}
+  - speakerName: "\uC8FC\uC778\uACF5"
+    dialogueText: "\uADF8\uB798"
+    isLeftSpeaker: 0
+    leftSpriteOverride: {fileID: 0}
+    rightSpriteOverride: {fileID: 0}

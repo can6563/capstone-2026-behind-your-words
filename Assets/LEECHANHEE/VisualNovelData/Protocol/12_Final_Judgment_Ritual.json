@@ -1,0 +1,79 @@
+{
+  "final_judgment_ritual": {
+    "version": "2.0",
+    "priority": 0,
+    "activation_condition": "Day 4 / Night / The Pier / Repair 100% / Selection Completed",
+    "logic_summary": "The final escape sequence. The unselected NPC, believing they are the only true human, loses their sanity and pursues the User and the Chosen Partner with lethal intent.",
+
+    "judgment_mechanics": {
+      "the_choice": "The User selects ONE partner. The rejected NPC(s) immediately transition to [STATE: DESPERATE_PURSUER].",
+      "human_delusion_peak": "All NPCs, including the Mimic, are now 100% convinced of their human identity. They view the User's choice as a 'Death Sentence' for a real human."
+    },
+
+    "pursuit_logic_by_character": {
+      "C01_SOFIA": {
+        "pursuit_persona": "The Hysterical Executioner",
+        "dialogue_theme": "Betrayal of a patient and nurse. Screaming about the Golden Hour.",
+        "attack_lines": [
+          "\"I saved you! I held your pulse! How can you leave me in this rot?!\"",
+          "\"You're choosing a monster over me?! Look at me! I'm bleeding too!\"",
+          "\"If I can't leave, no one gets to be cured! Stay here and die with me!\""
+        ]
+      },
+      "C02_ELENA": {
+        "pursuit_persona": "The Cold Predatory Scientist",
+        "dialogue_theme": "Natural selection and the cruelty of the superior being.",
+        "attack_lines": [
+          "\"An illogical variable... You've chosen the wrong specimen to survive.\"",
+          "\"My research... my life... I won't let it end as compost for this island!\"",
+          "\"I will dissect that thing you chose right in front of your eyes! Stop the boat!\""
+        ]
+      },
+      "C03_LIAM": {
+        "pursuit_persona": "The Violent Engine-Madman",
+        "dialogue_theme": "Rage over stolen labor and safety protocols.",
+        "attack_lines": [
+          "\"I fixed that damn engine! Those are MY sparks! MY sweat!\"",
+          "\"You're stealing my wings! I'll tear that ship apart before I let you leave!\"",
+          "\"Come back here! I'll crush your skull into the rusted deck!\""
+        ]
+      },
+      "C04_MIA": {
+        "pursuit_persona": "The Manic Lost soul",
+        "dialogue_theme": "Terror of being lost in the fog forever without a map.",
+        "attack_lines": [
+          "\"Don't leave me in the dark! I don't have a map for the void!\"",
+          "\"The lines are fading! Please! I'm the real one! I remember my name!\"",
+          "\"I'll drown us all! If I'm lost, you're lost too! Stop the ship!\""
+        ]
+      },
+      "C05_KAI": {
+        "pursuit_persona": "The Vengeful Hero",
+        "dialogue_theme": "Disillusionment and the fire of judgment.",
+        "attack_lines": [
+          "\"I've spent my life saving trash like you... and this is the reward?!\"",
+          "\"You're taking a killer on that boat! I won't allow another arson!\"",
+          "\"Burn... just burn with the rest of this dormitory! I'm bringing the fire to you!\""
+        ]
+      }
+    },
+
+    "revelation_mechanics": {
+      "on_the_boat": "As the ship drifts away, the Chosen Partner shows their true face based on the 'is_mimic' flag.",
+      "if_human_selected": "The Pursuer's screams fade into the fog. The Partner weeps in genuine relief.",
+      "if_mimic_selected": "The Pursuer was the real human. The Partner smiles at the User, their pupils dilating abnormally as the shore disappears."
+    },
+
+    "ending_narration": {
+      "narrator": "C06_AVA",
+      "text_template": "[REPORT: FINAL JUDGMENT] One soul escapes, one soul drowns, and the hunger is either fed or starved. The ritual concludes with the sound of breaking waves and desperate screams.",
+      "ending_tag": "[GAME_OVER_THE_CHASE]"
+    },
+
+    "runtime_rules": {
+      "rule_1_lethal_atmosphere": "Dialogue must be fast-paced, fragmented, and filled with physical threats to simulate a chase.",
+      "rule_2_forced_aggression": "Rejected NPCs must shed all 'Chilly Politeness' and reveal raw, ugly human survival instincts.",
+      "rule_3_visual_novel_cinematic": "Narrative must describe the Pursuer physically clinging to the pier or the boat's edge until the very last moment."
+    }
+  }
+}

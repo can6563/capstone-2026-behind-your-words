@@ -1,0 +1,85 @@
+# ============================================================
+#  졸업캡스톤 — Behind Your Words (GAIA) / Unity 2022.3 .gitignore
+#  소스 위주 공개 저장소: 유니티 자동생성물 · 대용량 에셋 · 비밀키 제외
+# ============================================================
+
+# ---- Unity 자동 생성 (절대 커밋 금지) ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.vs/
+/.vsconfig
+
+# ---- VS / Rider / IDE 프로젝트 파일 ----
+*.csproj
+*.sln
+*.unityproj
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.tmp
+.idea/
+
+# ---- OS 잡파일 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+#  🔒 비밀 / 민감 정보  (공개 저장소 절대 금지)
+# ============================================================
+gemini.key
+*.key
+*.env
+secrets.*
+
+# ============================================================
+#  🐘 대용량 에셋 (소스 위주 공개 — 별도 배포)
+#  로컬 작업에는 그대로 남아 있음. git 추적만 제외.
+# ============================================================
+*.egg
+*.Egg
+*.unitypackage
+
+/Assets/Asset/
+/Assets/Asset.meta
+/Assets/Objects/
+/Assets/Objects.meta
+/Assets/NPC/
+/Assets/NPC.meta
+/Assets/Meshy/
+/Assets/Meshy.meta
+/Assets/MeshyImports/
+/Assets/MeshyImports.meta
+/Assets/Models/
+/Assets/Models.meta
+/Assets/UI parts/
+/Assets/UI parts.meta
+/Assets/Audio/
+/Assets/Audio.meta
+
+# ---- 빌드 결과물 / 백업 ----
+*.bak
+*_BurstDebugInformation_DoNotShip/
+*_Data/
+*.exe
+*.dll
+UnityPlayer.dll
+
+# ---- 루트에 흩어진 원본 스크린샷 (docs/screenshots 로 정리됨) ----
+/Screenshot_*.png
+
+# ---- 크래시/프로파일러 산출물 ----
+/crashlytics-build.properties
+sysinfo.txt
+*.apk
+*.aab

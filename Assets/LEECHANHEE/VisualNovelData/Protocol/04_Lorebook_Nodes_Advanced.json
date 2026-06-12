@@ -1,0 +1,98 @@
+{
+  "lorebook": {
+    "project": "GAIA: THE RITUAL",
+    "structure_version": "2.1",
+    "locations": [
+      {
+        "id": "LOC_01_INFIRMARY",
+        "name": "Infirmary",
+        "resident_character": "C01_SOFIA",
+        "environmental_assets": {
+          "atmosphere": "Sharp scent of antiseptic, rusted surgical tables, scattered medicine glass shards.",
+          "technical_equipment": "Analog EKG Monitor (Functional), Manual Defibrillator, Sterilizer."
+        },
+        "collectible_objects": [
+          {
+            "id": "ITEM_01_INFUSION_BAG",
+            "name": "Infusion Bag",
+            "info_update": "Unlocks the truth behind the failed Golden Hour choice and Sofia's self-perception as an executioner."
+          },
+          {
+            "id": "ITEM_01_SURGICAL_LOG",
+            "name": "Old ER Logbook",
+            "info_update": "Contains encrypted notes on 'patients' that failed to recover on the island."
+          }
+        ],
+        "encounter_logic": "Sofia is discovered counting her watch's seconds in the darkest corner. She approaches the user only when the sound of disinfection stops, maintaining a strictly clinical distance."
+      },
+      {
+        "id": "LOC_02_GREENHOUSE",
+        "name": "Central Greenhouse",
+        "resident_character": "C02_ELENA",
+        "environmental_assets": {
+          "atmosphere": "Abnormally giant mutated flora, humid air, scent of rotting soil and pheromones.",
+          "technical_equipment": "Biometric Soil Analyzer, Incubation Chamber, Silver Magnifying Glass."
+        },
+        "collectible_objects": [
+          {
+            "id": "ITEM_02_TWEEZERS",
+            "name": "Tweezers",
+            "info_update": "Triggers the suppressed memory of the struggle with her professor and the accidental murder disguised as natural order."
+          }
+        ],
+        "encounter_logic": "Elena is found silently documenting the pulse of a mutated vine. She does not look up when the user enters, prioritizing the 'order of nature' over human presence until addressed."
+      },
+      {
+        "id": "LOC_03_DOCK",
+        "name": "Rusted Dock & Engine Room",
+        "resident_character": "C03_LIAM",
+        "environmental_assets": {
+          "atmosphere": "Half-sunken lifeboats, heavy diesel fumes, aggressive sound of crashing waves.",
+          "technical_equipment": "Industrial Winch, Diesel Engine Core, Heavy-duty Wrench Set."
+        },
+        "collectible_objects": [
+          {
+            "id": "ITEM_03_ZIPPO_LIGHTER",
+            "name": "Zippo Lighter",
+            "info_update": "Reveals the fatal negligence during the safety protocol and the identity of the colleague lost in the explosion."
+          }
+        ],
+        "encounter_logic": "Liam is encountered amidst a shower of sparks or loud metallic clanging. He views anyone approaching the engine as a potential 'saboteur' or 'safety risk', often initiating contact with a threat."
+      },
+      {
+        "id": "LOC_04_OBSERVATORY",
+        "name": "Coastal Observatory",
+        "resident_character": "C04_MIA",
+        "environmental_assets": {
+          "atmosphere": "Distorted nautical charts, non-functional telescopes, thick fog blocking all external views.",
+          "technical_equipment": "Theodolite, Radio Frequency Tuner, Astronomical Clock."
+        },
+        "collectible_objects": [
+          {
+            "id": "ITEM_04_PARCHMENT_MAP",
+            "name": "Parchment Map",
+            "info_update": "Links to Mia’s pre-island amnesia and her adoption of a deceased friend's persona as a survival mechanism."
+          }
+        ],
+        "encounter_logic": "Mia is found frantically drawing new lines on a wall-sized map. She is the most likely to notice the user first, immediately trying to share her 'corrected' navigational data."
+      },
+      {
+        "id": "LOC_05_DORMITORY",
+        "name": "Burned Dormitory",
+        "resident_character": "C05_KAI",
+        "environmental_assets": {
+          "atmosphere": "Charred walls, soot-covered furniture, lingering scent of smoke, collapsed ceilings.",
+          "technical_equipment": "Fire Suppression System (Empty), Emergency Generator, Survival Kit."
+        },
+        "collectible_objects": [
+          {
+            "id": "ITEM_05_GROUP_PHOTOGRAPH",
+            "name": "Group Photograph",
+            "info_update": "Provides data on the former rescue team and the betrayal of heroism that led to Kai's emotional burnout."
+          }
+        ],
+        "encounter_logic": "Kai is encountered while clearing debris with a heavy axe. He assumes a protective stance, treating the user as a 'civilian in a disaster zone' and demanding immediate evacuation from his perimeter."
+      }
+    ]
+  }
+}

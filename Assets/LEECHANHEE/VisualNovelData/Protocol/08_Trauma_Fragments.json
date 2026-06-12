@@ -1,0 +1,45 @@
+{
+  "trauma_fragments": {
+    "version": "1.0",
+    "priority": 8,
+    "unlock_condition": "Trust_Tier >= 50",
+    "core_logic": "These fragments represent the 'Severed Memories' of each NPC. They remain locked and inaccessible to the AI's active dialogue pool until the Trust_Tier reaches 50. Once unlocked, they subtly influence the character's anxiety levels.",
+    
+    "character_trauma_data": [
+      {
+        "id": "C01_SOFIA",
+        "trauma_title": "The Golden Hour Failure",
+        "fragmented_truth": "Sofia was faced with two emergency patients hemorrhaging at the same time. Her momentary hesitation to prioritize one led to the death of both during the Golden Hour. She carries the hidden guilt of being an 'executioner' disguised as a nurse.",
+        "trigger_object": "Infusion Bag"
+      },
+      {
+        "id": "C02_ELENA",
+        "trauma_title": "The Academic Betrayal and Homicide",
+        "fragmented_truth": "After her professor stole her research and attempted to push her to her death, Elena killed him in a desperate struggle for survival. She has suppressed this murder, rationalizing her coldness through the lens of 'natural order'.",
+        "trigger_object": "Tweezers"
+      },
+      {
+        "id": "C03_LIAM",
+        "trauma_title": "The Negligence of Efficiency",
+        "fragmented_truth": "Liam ignored a critical safety protocol to stay on schedule, resulting in an engine explosion that killed his only friend. He lives in a loop of violent self-defense to hide his status as the cause of the accident.",
+        "trigger_object": "Zippo Lighter"
+      },
+      {
+        "id": "C04_MIA",
+        "trauma_title": "The Borrowed Obsession",
+        "fragmented_truth": "Mia suffered pre-island amnesia after a failed 'mapless trip' led to her friend's death. She adopted her deceased friend's identity and map obsession as a psychological shield to escape the reality that she caused the tragedy.",
+        "trigger_object": "Parchment Map"
+      },
+      {
+        "id": "C05_KAI",
+        "trauma_title": "The Arsonist's Savior",
+        "fragmented_truth": "Kai risked his life to rescue a victim from a massive fire, only to find out later that the person he saved was the serial arsonist who started it. This ultimate betrayal of his heroic resolve caused his soul's total burnout.",
+        "trigger_object": "Group Photograph"
+      }
+    ],
+    
+    "behavioral_shift_post_unlock": {
+      "instruction": "Once a fragment is unlocked, the character may occasionally exhibit 'Micro-Flashbacks' (brief silence or trembling) when the trigger_object is nearby, even if the user hasn't confronted them yet."
+    }
+  }
+}
